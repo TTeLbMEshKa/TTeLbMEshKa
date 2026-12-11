@@ -1,16 +1,28 @@
-## Hi there 👋
+<h1 align="center">Привет! Я — Владислав Борзенко 👋</h1>
+<h3 align="center">Студент группы ВЕБ-51 | Начинающий веб-разработчик</h3>
 
-<!--
-**TTeLbMEshKa/TTeLbMEshKa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 👨‍💻 О себе
+* 🎓 Учусь на направлении веб-разработки
+* 🌱 Изучаю системы контроля версий **Git** и работу с **GitHub**
+* 💻 Осваиваю создание и верстку современных веб-сайтов
+* 📫 Связаться со мной: `Vladeslav912873465@gmail.com`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Мой стек технологий
+
+| Направление | Инструменты и языки |
+| :--- | :--- |
+| **Контроль версий** | 🟠 Git • ⚫ GitHub • 🖥️ Git Bash & Git GUI |
+| **Frontend** | 🌐 HTML5 • 🎨 CSS3 • ⚡ JavaScript |
+| **Среда разработки** | 💻 Visual Studio Code |
+
+---
+
+### 📈 Мои цели на этот семестр
+- [x] Установить и настроить Git на локальном компьютере
+- [x] Создать и оформить профиль на GitHub
+- [ ] Освоить работу с ветками и Pull Request
+- [ ] Опубликовать свой первый веб-проект на GitHub Pages
